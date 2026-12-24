@@ -1,1 +1,27 @@
-Welcome to the aether-lms wiki!
+Aether LMS adds courses, lessons, topics and quizzes to a Statamic site. It enrolls users, records each learner's progress and quiz attempts, and gates lessons by access mode and order. It is the Statamic replacement for LearnDash on UAMS sites.
+
+This wiki holds the walkthrough, the task guides, troubleshooting and the reference. The [README](https://github.com/UAMS-Web/aether-lms#readme) keeps the overview, the requirements and installation.
+
+## Getting started
+
+*   [Installation (README)](https://github.com/UAMS-Web/aether-lms#installation): add the package to a Statamic install.
+*   [Your first course](Your-first-course): from an empty site to a learner completing a course.
+
+## Guides
+
+*   [Enrolling a user group](Enrolling-a-user-group): give every member of a Statamic user group a course, and fill in their enrollments.
+*   [Opening lessons in order](Opening-lessons-in-order): lock each lesson until the ones before it are complete, and complete a lesson by passing its quiz.
+
+## Troubleshooting
+
+*   [Troubleshooting](Troubleshooting): one entry per symptom, with its cause and fix.
+
+## Reference
+
+*   [Configuration](Configuration): the feature switches and the rate limits.
+*   [Tags](Tags): `lms_enroll`, `lms_complete`, `lms_progress` and `lms_quiz`.
+*   [Commands, routes and events](Commands-routes-and-events): the Artisan commands, the routes the controls post to, the database tables and the events.
+
+## Project
+
+*   [Project](Project): where the add-on is developed and how to report a problem.
