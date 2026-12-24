@@ -9,6 +9,8 @@
 
 *   [Enrolling a user group](Enrolling-a-user-group)
 *   [Opening lessons in order](Opening-lessons-in-order)
+*   [Adding course blocks to a page](Adding-course-blocks-to-a-page)
+*   [Issuing certificates](Issuing-certificates)
 
 **Troubleshooting**
 
