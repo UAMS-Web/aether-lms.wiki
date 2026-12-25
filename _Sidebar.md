@@ -11,6 +11,7 @@
 *   [Opening lessons in order](Opening-lessons-in-order)
 *   [Adding course blocks to a page](Adding-course-blocks-to-a-page)
 *   [Issuing certificates](Issuing-certificates)
+*   [Reviewing learners and quiz results](Reviewing-learners-and-quiz-results)
 
 **Troubleshooting**
 
